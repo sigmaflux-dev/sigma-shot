@@ -1,16 +1,15 @@
 <p align="right"><b>English</b> · <a href="README.md">Русский</a></p>
 
-<table>
-  <tr>
-    <td width="116" valign="top"><img src="icon.png" width="104" height="104" alt="Sigma Shot icon"></td>
-    <td valign="top">
-      <h1>Sigma Shot</h1>
-      <p><strong>Screenshotter and editor for macOS: select a region or a whole page, mark it up, copy or save.</strong> The editor opens right after selection, and captures stay on your Mac unless you choose image search yourself.</p>
-      <p><a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest"><img src="assets/download-button-en.svg" width="272" height="56" alt="Download Sigma Shot for macOS"></a><br>
-      <sub>v0.1.0 · macOS 14+ · Apple Silicon</sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="icon.png" width="88" height="88" alt="Sigma Shot icon"></p>
+
+<h1 align="center">Sigma Shot</h1>
+
+<p align="center"><strong>Screenshotter and editor for macOS: select a region or a whole page, mark it up, copy or save.</strong><br>
+The editor opens right after selection, and captures stay on your Mac unless you choose image search yourself.</p>
+
+<p align="center"><a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest"><img src="assets/download-button-en.svg" width="272" height="56" alt="Download Sigma Shot for macOS"></a></p>
+
+<p align="center"><sub>v0.1.0 · macOS 14+ · Apple Silicon</sub></p>
 
 The app is called «Снимок» (Snímok) on your Mac. A small tool I built for myself and decided to release.
 

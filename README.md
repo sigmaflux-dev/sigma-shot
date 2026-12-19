@@ -1,16 +1,15 @@
 <p align="right"><a href="README.en.md">English</a> · <b>Русский</b></p>
 
-<table>
-  <tr>
-    <td width="116" valign="top"><img src="icon.png" width="104" height="104" alt="Иконка Sigma Shot"></td>
-    <td valign="top">
-      <h1>Sigma Shot</h1>
-      <p><strong>Скриншотер и редактор для macOS: выделили область или страницу — подписали, скопировали или сохранили.</strong> Редактор открывается сразу после выделения, а снимки остаются на Mac, пока вы сами не выберете поиск по картинке.</p>
-      <p><a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest"><img src="assets/download-button.svg" width="267" height="56" alt="Скачать Sigma Shot для macOS"></a><br>
-      <sub>v0.1.0 · macOS 14+ · Apple Silicon</sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="icon.png" width="88" height="88" alt="Иконка Sigma Shot"></p>
+
+<h1 align="center">Sigma Shot</h1>
+
+<p align="center"><strong>Скриншотер и редактор для macOS: выделили область или страницу — подписали, скопировали или сохранили.</strong><br>
+Редактор открывается сразу после выделения, а снимки остаются на Mac, пока вы сами не выберете поиск по картинке.</p>
+
+<p align="center"><a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest"><img src="assets/download-button.svg" width="267" height="56" alt="Скачать Sigma Shot для macOS"></a></p>
+
+<p align="center"><sub>v0.1.0 · macOS 14+ · Apple Silicon</sub></p>
 
 В приложении называется «Снимок». Небольшая программа, которую я сделал для себя и решил выложить.
 
