@@ -4,13 +4,13 @@
 
 <h1 align="center">Sigma Shot</h1>
 
-<p align="center"><strong>Screenshotter and editor for macOS.</strong><br>
+<p align="center"><strong>Screenshotter and editor for macOS and Windows.</strong><br>
 Select a region or a whole page — mark it up, copy or save.<br>
-The editor opens right after selection; captures stay on your Mac unless you choose image search yourself.</p>
+The editor opens right after selection; captures stay on your computer unless you choose image search yourself.</p>
 
 <p align="center"><a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest"><img src="assets/download-button-en.svg" width="272" height="56" alt="Download Sigma Shot for macOS"></a></p>
 
-<p align="center"><sub>v0.1.0 · macOS 14+ · Apple Silicon</sub></p>
+<p align="center"><sub>v0.3.0 · macOS 14+ (Apple Silicon) · Windows 10 1903+/11 x64</sub></p>
 
 The app is called «Снимок» (Snímok) on your Mac. A small tool I built for myself and decided to release.
 
@@ -62,11 +62,13 @@ The app is called «Снимок» (Snímok) on your Mac. A small tool I built f
 
 Letter keys also work in the Russian keyboard layout. The mouse wheel changes stroke width or text size. While typing text, `Enter` commits it and `Shift+Enter` inserts a line break. Capture shortcuts can be remapped in settings — the gear in the bottom panel.
 
+On Windows the same actions use `Ctrl` instead of `⌘`: capture region / screen / page — `Ctrl+Shift+2` / `Ctrl+Shift+1` / `Ctrl+Shift+6`, copy / save / print — `Ctrl+C` / `Ctrl+S` / `Ctrl+P`, undo — `Ctrl+Z`, close — `Esc` or `Ctrl+W`. Capture shortcuts can be remapped in settings.
+
 ## Install
 
 Requires macOS 14 or later and an Apple Silicon Mac.
 
-1. Download `SigmaShot-0.1.0-macos-arm64.zip` from the [releases page](https://github.com/sigmaflux-dev/sigma-shot/releases/latest) and unzip it.
+1. Download `SigmaShot-0.3.0-macos-arm64.zip` from the [releases page](https://github.com/sigmaflux-dev/sigma-shot/releases/latest) and unzip it.
 2. Drag «Снимок.app» into Applications.
 3. Open the app for the first time — see below.
 
@@ -80,6 +82,15 @@ The app is signed without Apple notarization, so macOS blocks it on first launch
 
 After launch the app lives in the menu bar.
 
+## Windows 10 1903+ and Windows 11 x64
+
+Requires Windows 10 version 1903 or later, or Windows 11, 64-bit (x64).
+
+1. Download `SigmaShot-0.3.0-x64-setup.exe` from the [releases page](https://github.com/sigmaflux-dev/sigma-shot/releases/latest) and run it.
+2. Installation is per-user and does not require administrator rights. If needed, the installer deploys the WebView2 runtime itself (an internet connection is required for that).
+3. Windows may show the blue “Windows protected your PC” dialog: this is the SmartScreen warning for an app without a paid code-signing certificate. Click **More info**, then **Run anyway**.
+4. After installation, Sigma Shot lives in the system tray and the Start menu. Capture a region with `Ctrl+Shift+2`, the full screen with `Ctrl+Shift+1`, the whole page with `Ctrl+Shift+6`. Tray menu: capture actions, “Start at login” and “Quit”.
+
 ## Privacy
 
 Everything runs on your computer: captures are not sent anywhere until you choose image search yourself. In that case the selected fragment goes to the service you picked — Yandex or Google.
@@ -88,6 +99,7 @@ Everything runs on your computer: captures are not sent anywhere until you choos
 
 - The source code is not publicly available.
 - macOS 14 or later is required; only Apple Silicon is supported. The app will not run on Intel Macs.
+- Windows requires Windows 10 1903+ or Windows 11 x64. The installer is not signed with a paid certificate, so SmartScreen shows “More info → Run anyway”.
 - There is no Apple notarization: the first launch goes through right-click → Open or Open Anyway.
 - Image search depends on Yandex and Google services. If they change something, open the search manually instead.
 - Full-page capture is made for regular websites: up to 48 screens, 16,000 px high and 150 MB. On endless feeds stitching may stop earlier.
