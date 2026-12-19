@@ -4,8 +4,9 @@
 
 <h1 align="center">Sigma Shot</h1>
 
-<p align="center"><strong>Скриншотер и редактор для macOS: выделили область или страницу — подписали, скопировали или сохранили.</strong><br>
-Редактор открывается сразу после выделения, а снимки остаются на Mac, пока вы сами не выберете поиск по картинке.</p>
+<p align="center"><strong>Скриншотер и редактор для macOS.</strong><br>
+Выделили область или страницу — подписали, скопировали или сохранили.<br>
+Редактор открывается сразу после выделения; снимки остаются на Mac, пока вы сами не выберете поиск по картинке.</p>
 
 <p align="center"><a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest"><img src="assets/download-button.svg" width="267" height="56" alt="Скачать Sigma Shot для macOS"></a></p>
 

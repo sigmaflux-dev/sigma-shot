@@ -4,8 +4,9 @@
 
 <h1 align="center">Sigma Shot</h1>
 
-<p align="center"><strong>Screenshotter and editor for macOS: select a region or a whole page, mark it up, copy or save.</strong><br>
-The editor opens right after selection, and captures stay on your Mac unless you choose image search yourself.</p>
+<p align="center"><strong>Screenshotter and editor for macOS.</strong><br>
+Select a region or a whole page — mark it up, copy or save.<br>
+The editor opens right after selection; captures stay on your Mac unless you choose image search yourself.</p>
 
 <p align="center"><a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest"><img src="assets/download-button-en.svg" width="272" height="56" alt="Download Sigma Shot for macOS"></a></p>
 
