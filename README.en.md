@@ -10,7 +10,7 @@ The editor opens right after selection; captures stay on your computer unless yo
 
 <p align="center"><a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest"><img src="assets/download-button-en.svg" width="300" height="56" alt="Download Sigma-Shot for Windows"></a></p>
 
-<p align="center"><sub>v0.3.0 for Windows 10 1903+/11 x64 · macOS 14+ (Apple Silicon) — version 0.2.0</sub></p>
+<p align="center"><sub>v0.3.1 for Windows 10 1903+/11 x64 · macOS 14+ (Apple Silicon) — version 0.2.1</sub></p>
 
 Sigma-Shot is a small tool I built for myself and decided to release. The Windows installer is styled in Sigma Flux brand.
 
@@ -40,7 +40,7 @@ Sigma-Shot is a small tool I built for myself and decided to release. The Window
 - Opens right after selection. The background is dimmed, the frame resizes by its handles and annotations stay in place.
 - Rectangle, ellipse, line, arrow, pencil, marker, mosaic, text and eyedropper. Elements can be moved and resized; `⌘Z` / `Ctrl+Z` undoes.
 - Five quick colors (`1`–`5`), a custom palette, a HEX field and the eyedropper.
-- Copy (`⌘C` / `Ctrl+C`), save as PNG (`⌘S` / `Ctrl+S`), print (`⌘P` / `Ctrl+P`).
+- Copy (`⌘C` / `Ctrl+C`), save as PNG (`⌘S` / `Ctrl+S`), print (`⌘P` / `Ctrl+P`). After a successful action the editor closes by itself. The save folder can be chosen in settings, and the last folder picked in the save dialog is remembered.
 - Dark and light themes.
 
 **Image search**
@@ -68,17 +68,17 @@ Letter keys also work in the Russian keyboard layout. The mouse wheel changes st
 
 Requires Windows 10 version 1903 or later, or Windows 11, 64-bit (x64).
 
-1. Download `SigmaShot-0.3.0-x64-setup.exe` from the [releases page](https://github.com/sigmaflux-dev/sigma-shot/releases/tag/v0.3.0) and run it.
+1. Download `SigmaShot-0.3.1-x64-setup.exe` from the [releases page](https://github.com/sigmaflux-dev/sigma-shot/releases/tag/v0.3.1) and run it.
 2. Installation is per-user into `%LOCALAPPDATA%\Sigma-Shot` and does not require administrator rights. If needed, the installer deploys the WebView2 runtime itself (an internet connection is required for that).
 3. Windows may show the blue “Windows protected your PC” dialog: this is the SmartScreen warning for an app without a paid code-signing certificate. Click **More info**, then **Run anyway**.
 4. On the last step the installer shows useful links: the Telegram blog “Атлант расправил кошелек — блог Mosdisplay и Sigma Flux” (Atlas Shrugged the Wallet — Mosdisplay & Sigma Flux blog), Telegram, VK, `sigmaflux.ru` and GitHub. Links open in your browser on click.
 5. After installation Sigma-Shot lives in the system tray and the Start menu. Capture a region with `Ctrl+Shift+2`, the full screen with `Ctrl+Shift+1`, the whole page with `Ctrl+Shift+6`. Tray menu: capture actions, “Start at login” and “Quit”.
 
-### macOS 14+ (Apple Silicon) — version 0.2.0
+### macOS 14+ (Apple Silicon) — version 0.2.1
 
-A macOS build of 0.3.0 has not been published yet; the current Mac version is 0.2.0, where the app is called «Снимок» (Snímok). Requires macOS 14 or later and an Apple Silicon Mac.
+A macOS build of 0.3.x has not been published yet; the current Mac version is 0.2.1, where the app is called «Снимок» (Snímok). Requires macOS 14 or later and an Apple Silicon Mac.
 
-1. Download `SigmaShot-0.2.0-macos-arm64.zip` from the [v0.2.0 release page](https://github.com/sigmaflux-dev/sigma-shot/releases/tag/v0.2.0) and unzip it.
+1. Download `SigmaShot-0.2.1-macos-arm64.zip` from the [v0.2.1 release page](https://github.com/sigmaflux-dev/sigma-shot/releases/tag/v0.2.1) and unzip it.
 2. Drag «Снимок.app» into Applications.
 3. Open the app. macOS warns that the developer is not verified: this is normal for a free app with local signing.
 4. Allow Screen Recording: System Settings → Privacy & Security → Screen Recording → enable «Снимок». The app may ask to restart afterwards.
