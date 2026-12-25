@@ -4,21 +4,25 @@
 
 <h1 align="center">Sigma-Shot</h1>
 
-<p align="center"><strong>Screenshotter and editor for Windows and macOS.</strong><br>
-Select a region or a whole page — mark it up, copy or save.<br>
-The editor opens right after selection; captures stay on your computer unless you choose image search yourself.</p>
+<p align="center"><strong>Free screenshot tool and editor for Windows and macOS.</strong><br>
+Select a region, the whole screen or a long scrolling page, add arrows, text and a marker — then copy or save PNG in seconds.<br>
+No account and no cloud: captures stay on your computer.</p>
 
-<p align="center"><a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest"><img src="assets/download-button-en.svg" width="300" height="56" alt="Download Sigma-Shot for Windows"></a></p>
+<p align="center">
+  <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.3.1/SigmaShot-0.3.1-x64-setup.exe"><img src="assets/download-button-en.svg" width="300" height="56" alt="Download Sigma-Shot for Windows 10/11 — exe installer"></a>
+  &nbsp;
+  <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.2.1/SigmaShot-0.2.1-macos-arm64.zip"><img src="assets/download-macos-en.svg" width="300" height="56" alt="Download Snimok (Sigma-Shot) for macOS 14+ Apple Silicon — zip"></a>
+</p>
 
-<p align="center"><sub>v0.3.1 for Windows 10 1903+/11 x64 · macOS 14+ (Apple Silicon) — version 0.2.1</sub></p>
+<p align="center"><sub><b>Windows 10/11 x64</b> · .exe installer, 4.7 MB &nbsp;·&nbsp; <b>macOS 14+ (Apple Silicon)</b> · .zip archive, 3.8 MB<br>
+The buttons start the download right away, with no release page in between. <a href="https://github.com/sigmaflux-dev/sigma-shot/releases">Other versions →</a></sub></p>
 
-Sigma-Shot is a small tool I built for myself and decided to release. The Windows installer is styled in Sigma Flux brand.
+## Why Sigma-Shot
 
-## At a glance
-
-- **Editor right away** — selection opens a frame on a dimmed background: draw, annotate, hide what you do not need.
-- **Three ways to capture** — a region, the whole screen or a full scrolling page.
-- **Local by default** — captures stay on your computer; nothing leaves it unless you send it to image search yourself.
+- **Three capture modes** — a region, the whole screen or a full scrolling page (up to 48 screens and 16,000 px high).
+- **The editor opens right away** — rectangle, ellipse, line, arrow, pencil, marker, mosaic, text and eyedropper; palette, HEX, undo, dark and light themes.
+- **One step to done** — copy or save PNG and the editor closes by itself; the save folder is remembered.
+- **Free and local** — no sign-up or subscription; image search in Yandex and Google only runs when you choose it.
 
 ## What it looks like
 
@@ -28,7 +32,7 @@ Sigma-Shot is a small tool I built for myself and decided to release. The Window
 ![Sigma-Shot editor over mosdisplay.ru: a 2300×1440 px selection, labels, an arrow, a box and the color panel](screenshots/colors.jpg)
 <sub>The editor over mosdisplay.ru with the color panel open: quick swatches, stroke width, palette and the HEX field (<code>#007AFF</code>).</sub>
 
-## Features
+## Sigma-Shot features
 
 **Capture**
 
@@ -62,13 +66,13 @@ Sigma-Shot is a small tool I built for myself and decided to release. The Window
 
 Letter keys also work in the Russian keyboard layout. The mouse wheel changes stroke width or text size. While typing text, `Enter` commits it and `Shift+Enter` inserts a line break. Capture shortcuts can be remapped in settings — the gear in the bottom panel.
 
-## Install
+## Install Sigma-Shot
 
 ### Windows 10 1903+ and Windows 11 x64
 
 Requires Windows 10 version 1903 or later, or Windows 11, 64-bit (x64).
 
-1. Download `SigmaShot-0.3.1-x64-setup.exe` from the [releases page](https://github.com/sigmaflux-dev/sigma-shot/releases/tag/v0.3.1) and run it.
+1. Download `SigmaShot-0.3.1-x64-setup.exe` (the “Download for Windows” button above starts the download right away) and run it.
 2. Installation is per-user into `%LOCALAPPDATA%\Sigma-Shot` and does not require administrator rights. If needed, the installer deploys the WebView2 runtime itself (an internet connection is required for that).
 3. Windows may show the blue “Windows protected your PC” dialog: this is the SmartScreen warning for an app without a paid code-signing certificate. Click **More info**, then **Run anyway**.
 4. On the last step the installer shows useful links: the Telegram blog “Атлант расправил кошелек — блог Mosdisplay и Sigma Flux” (Atlas Shrugged the Wallet — Mosdisplay & Sigma Flux blog), Telegram, VK, `sigmaflux.ru` and GitHub. Links open in your browser on click.
