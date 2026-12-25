@@ -10,15 +10,16 @@ No account and no cloud: captures stay on your computer.</p>
 
 <h2 align="center">Download</h2>
 
+<div align="center">
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="280">
       <img src="assets/platform-windows.svg" width="48" height="48" alt="Windows"><br><br>
       <strong>Windows 10/11 x64</strong><br>
       <sub>.exe installer · 4.7 MB · v0.3.1</sub><br><br>
       <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.3.1/SigmaShot-0.3.1-x64-setup.exe"><strong>Download for Windows ↓</strong></a>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="280">
       <img src="assets/platform-macos.svg" width="48" height="48" alt="macOS"><br><br>
       <strong>macOS 14+ · Apple Silicon</strong><br>
       <sub>.zip archive · 3.8 MB · v0.2.1</sub><br><br>
@@ -26,6 +27,7 @@ No account and no cloud: captures stay on your computer.</p>
     </td>
   </tr>
 </table>
+</div>
 
 <p align="center"><sub>The links start the download right away, with no release page in between. On macOS the app is called «Снимок» (Snimok). <a href="https://github.com/sigmaflux-dev/sigma-shot/releases">Other versions →</a></sub></p>
 

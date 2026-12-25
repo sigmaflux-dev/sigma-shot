@@ -10,15 +10,16 @@
 
 <h2 align="center">Скачать</h2>
 
+<div align="center">
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="280">
       <img src="assets/platform-windows.svg" width="48" height="48" alt="Windows"><br><br>
       <strong>Windows 10/11 x64</strong><br>
       <sub>Установщик .exe · 4,7 МБ · v0.3.1</sub><br><br>
       <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.3.1/SigmaShot-0.3.1-x64-setup.exe"><strong>Скачать для Windows ↓</strong></a>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="280">
       <img src="assets/platform-macos.svg" width="48" height="48" alt="macOS"><br><br>
       <strong>macOS 14+ · Apple Silicon</strong><br>
       <sub>Архив .zip · 3,8 МБ · v0.2.1</sub><br><br>
@@ -26,6 +27,7 @@
     </td>
   </tr>
 </table>
+</div>
 
 <p align="center"><sub>Ссылки скачивают файл сразу, без страницы релизов. На macOS приложение называется «Снимок». <a href="https://github.com/sigmaflux-dev/sigma-shot/releases">Другие версии →</a></sub></p>
 
