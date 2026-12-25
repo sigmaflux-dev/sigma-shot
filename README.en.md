@@ -10,8 +10,7 @@ No account and no cloud: captures stay on your computer.</p>
 
 <h2 align="center">Download</h2>
 
-<div align="center">
-<table>
+<table align="center">
   <tr>
     <td align="center" width="280">
       <img src="assets/platform-windows.svg" width="48" height="48" alt="Windows"><br><br>
@@ -27,7 +26,6 @@ No account and no cloud: captures stay on your computer.</p>
     </td>
   </tr>
 </table>
-</div>
 
 <p align="center"><sub>The links start the download right away, with no release page in between. On macOS the app is called «Снимок» (Snimok). <a href="https://github.com/sigmaflux-dev/sigma-shot/releases">Other versions →</a></sub></p>
 

@@ -10,8 +10,7 @@
 
 <h2 align="center">Скачать</h2>
 
-<div align="center">
-<table>
+<table align="center">
   <tr>
     <td align="center" width="280">
       <img src="assets/platform-windows.svg" width="48" height="48" alt="Windows"><br><br>
@@ -27,7 +26,6 @@
     </td>
   </tr>
 </table>
-</div>
 
 <p align="center"><sub>Ссылки скачивают файл сразу, без страницы релизов. На macOS приложение называется «Снимок». <a href="https://github.com/sigmaflux-dev/sigma-shot/releases">Другие версии →</a></sub></p>
 
