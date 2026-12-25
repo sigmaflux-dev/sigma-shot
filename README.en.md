@@ -8,14 +8,26 @@
 Select a region, the whole screen or a long scrolling page, add arrows, text and a marker — then copy or save PNG in seconds.<br>
 No account and no cloud: captures stay on your computer.</p>
 
-<p align="center">
-  <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.3.1/SigmaShot-0.3.1-x64-setup.exe"><img src="assets/download-button-en.svg" width="300" height="56" alt="Download Sigma-Shot for Windows 10/11 — exe installer"></a>
-  &nbsp;
-  <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.2.1/SigmaShot-0.2.1-macos-arm64.zip"><img src="assets/download-macos-en.svg" width="300" height="56" alt="Download Snimok (Sigma-Shot) for macOS 14+ Apple Silicon — zip"></a>
-</p>
+<h2 align="center">Download</h2>
 
-<p align="center"><sub><b>Windows 10/11 x64</b> · .exe installer, 4.7 MB &nbsp;·&nbsp; <b>macOS 14+ (Apple Silicon)</b> · .zip archive, 3.8 MB<br>
-The buttons start the download right away, with no release page in between. <a href="https://github.com/sigmaflux-dev/sigma-shot/releases">Other versions →</a></sub></p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/platform-windows.svg" width="48" height="48" alt="Windows"><br><br>
+      <strong>Windows 10/11 x64</strong><br>
+      <sub>.exe installer · 4.7 MB · v0.3.1</sub><br><br>
+      <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.3.1/SigmaShot-0.3.1-x64-setup.exe"><strong>Download for Windows ↓</strong></a>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/platform-macos.svg" width="48" height="48" alt="macOS"><br><br>
+      <strong>macOS 14+ · Apple Silicon</strong><br>
+      <sub>.zip archive · 3.8 MB · v0.2.1</sub><br><br>
+      <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.2.1/SigmaShot-0.2.1-macos-arm64.zip"><strong>Download for macOS ↓</strong></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>The links start the download right away, with no release page in between. On macOS the app is called «Снимок» (Snimok). <a href="https://github.com/sigmaflux-dev/sigma-shot/releases">Other versions →</a></sub></p>
 
 ## Why Sigma-Shot
 

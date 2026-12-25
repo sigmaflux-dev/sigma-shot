@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="295" height="56" viewBox="0 0 295 56" role="img" aria-label="Скачать для macOS">
-  <path d="M 12 0 H 283 A 12 12 0 0 1 295 12 V 44 A 12 12 0 0 1 283 56 H 12 A 12 12 0 0 1 0 44 V 12 A 12 12 0 0 1 12 0 Z" fill="#111827"/>
-  <g fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 32 17.5 V 30.5"/>
-    <path d="M 26.8 25.4 L 32 30.6 L 37.2 25.4"/>
-    <path d="M 25.5 37 H 38.5"/>
-  </g>
-  <text x="54" y="34.5" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.1">Скачать для macOS</text>
-</svg>

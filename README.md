@@ -8,14 +8,26 @@
 Выделите область, весь экран или длинную страницу целиком, добавьте стрелки, текст и маркер — и скопируйте или сохраните PNG за пару секунд.<br>
 Без регистрации и облака: снимки остаются на компьютере.</p>
 
-<p align="center">
-  <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.3.1/SigmaShot-0.3.1-x64-setup.exe"><img src="assets/download-button.svg" width="295" height="56" alt="Скачать Sigma-Shot для Windows 10/11 — установщик exe"></a>
-  &nbsp;
-  <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.2.1/SigmaShot-0.2.1-macos-arm64.zip"><img src="assets/download-macos.svg" width="295" height="56" alt="Скачать Снимок (Sigma-Shot) для macOS 14+ Apple Silicon — архив zip"></a>
-</p>
+<h2 align="center">Скачать</h2>
 
-<p align="center"><sub><b>Windows 10/11 x64</b> · установщик .exe, 4,7 МБ &nbsp;·&nbsp; <b>macOS 14+ (Apple Silicon)</b> · архив .zip, 3,8 МБ<br>
-Кнопки скачивают файл сразу, без страницы релизов. <a href="https://github.com/sigmaflux-dev/sigma-shot/releases">Другие версии →</a></sub></p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/platform-windows.svg" width="48" height="48" alt="Windows"><br><br>
+      <strong>Windows 10/11 x64</strong><br>
+      <sub>Установщик .exe · 4,7 МБ · v0.3.1</sub><br><br>
+      <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.3.1/SigmaShot-0.3.1-x64-setup.exe"><strong>Скачать для Windows ↓</strong></a>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/platform-macos.svg" width="48" height="48" alt="macOS"><br><br>
+      <strong>macOS 14+ · Apple Silicon</strong><br>
+      <sub>Архив .zip · 3,8 МБ · v0.2.1</sub><br><br>
+      <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.2.1/SigmaShot-0.2.1-macos-arm64.zip"><strong>Скачать для macOS ↓</strong></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Ссылки скачивают файл сразу, без страницы релизов. На macOS приложение называется «Снимок». <a href="https://github.com/sigmaflux-dev/sigma-shot/releases">Другие версии →</a></sub></p>
 
 ## Почему Sigma-Shot
 
